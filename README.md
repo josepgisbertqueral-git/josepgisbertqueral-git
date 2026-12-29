@@ -17,6 +17,3 @@ I work across low-level systems and application development, from x86 assembly o
 - **[ghost-in-the-maze](https://github.com/josepgisbertqueral-git/ghost-in-the-maze)** — Interactive 3D maze application built with C++, OpenGL 3.3, GLSL shaders, and Qt featuring Assimp model loading, normal mapping, and dynamic day/night lighting.
 - **[vilajoc](https://github.com/josepgisbertqueral-git/vilajoc)** — Hackathon prototype for a body-controlled physics game built with Godot 4 and MediaPipe pose tracking (Python, GDScript).
 
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/josep-gisbert-queral-08b85334b/)
